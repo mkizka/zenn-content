@@ -95,7 +95,7 @@ PDSにデータを保存して取り出して完結するような、例えばTO
 
 atprotoの良いところを紹介してきました。これから試してみたい方には公式から分かりやすいチュートリアルが出ています。
 
-https://atproto.com/ja/guides/applications
+https://atproto.com/ja/guides/statusphere-tutorial
 
 こちらはこの記事で紹介した単純なパターンではなく、ExpressサーバーとDBを使ったより本格的な構成になっています。
 
